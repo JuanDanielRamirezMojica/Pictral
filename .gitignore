@@ -1,0 +1,87 @@
+# ── Entorno virtual ───────────────────────────────────────────
+venv/
+.venv/
+env/
+.env
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ── Datos y cache (no subir fotos ni cache al repo) ───────────
+data/cache/
+data/exports/
+data/logs/
+*.parquet
+*.pkl
+*.pickle
+
+# ── Archivos de configuración local ──────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── IDEs ──────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Testing y cobertura ───────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+
+# ── Mypy / Ruff / Black ───────────────────────────────────────
+.mypy_cache/
+.ruff_cache/
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Archivos temporales de Windows ───────────────────────────
+desktop.ini
+$RECYCLE.BIN/
+
+# ── Archivos de fotos (nunca subir al repo) ───────────────────
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.heif
+*.tiff
+*.tif
+*.bak.jpg
+*.bak.jpeg
+
+# ── Streamlit ────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Debug scripts (opcionales, no son parte del proyecto) ─────
+debug_*.py
