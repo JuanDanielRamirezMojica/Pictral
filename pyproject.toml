@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "pictral"
+version = "0.1.0"
+description = "Geographic photo analytics system for personal photo libraries"
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "pandas>=2.1",
+    "pyarrow>=14.0",
+    "Pillow>=10.0",
+    "exifread>=3.0",
+    "piexif>=1.1.3",
+    "geopy>=2.4",
+    "folium>=0.15",
+    "scikit-learn>=1.3",
+    "hdbscan>=0.8.33",
+    "plotly>=5.17",
+    "streamlit>=1.28",
+    "pydantic-settings>=2.0",
+    "structlog>=23.2",
+    "pillow-heif>=0.14",
+    "tqdm>=4.66",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "black>=23.0",
+    "ruff>=0.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --cov=pictral --cov-report=term-missing"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pictral*"]
